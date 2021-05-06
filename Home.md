@@ -11,5 +11,6 @@
 
 [**Severity System**](https://github.com/Coralise/CustomBansPlus/wiki/Severity-System)  
 [**Full List of Commands**](https://github.com/Coralise/CustomBansPlus/wiki/All-Commands)
+[**Full List of Permissions**](https://github.com/Coralise/CustomBansPlus/wiki/Permissions)
 
 ***
