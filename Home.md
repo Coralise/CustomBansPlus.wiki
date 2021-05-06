@@ -9,7 +9,7 @@
 
 ***
 
-[**Severity System**](https://github.com/Coralise/CustomBansPlus/wiki/Severity-System)
+[**Severity System**](https://github.com/Coralise/CustomBansPlus/wiki/Severity-System)  
 [**Full List of Commands**](https://github.com/Coralise/CustomBansPlus/wiki/All-Commands)
 
 ***
