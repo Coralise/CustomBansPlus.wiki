@@ -1,2 +1,2 @@
 Main Page
-> Severity System
+* Severity System
