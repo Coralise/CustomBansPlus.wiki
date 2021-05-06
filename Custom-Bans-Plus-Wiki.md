@@ -1,4 +1,12 @@
 ![Custom Bans Plus](https://i.imgur.com/MjrIuHQ.jpg)
 ![Wiki](https://i.imgur.com/36xG6nr.png)
 
-**Severity System**
+***
+
+![About](https://i.imgur.com/qTMlVOg.png)
+
+**Custom Bans Plus** is an **All-In-One Ban Management Plugin** with all the features you need in a ban manager and more. It has a completely customizable system that gives users the freedom of how they want their appearance to look as part of their server's overall aesthetics. The plugin also has a unique feature which makes organizing your server's protocols and procedures way easier.
+
+***
+
+[**Severity System**](https://github.com/Coralise/CustomBansPlus/wiki/Severity-System)
