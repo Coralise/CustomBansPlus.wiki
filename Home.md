@@ -10,3 +10,5 @@
 ***
 
 [**Severity System**](https://github.com/Coralise/CustomBansPlus/wiki/Severity-System)
+
+***
