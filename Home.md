@@ -9,6 +9,8 @@
 
 ***
 
+- [**Getting Started**](https://github.com/Coralise/CustomBansPlus/wiki/Getting-Started)
+
 - [**Config.yml**](https://github.com/Coralise/CustomBansPlus/wiki/config.yml)  
 
 - [**Full List of Commands**](https://github.com/Coralise/CustomBansPlus/wiki/All-Commands)  
