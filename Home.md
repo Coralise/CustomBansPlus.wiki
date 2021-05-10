@@ -15,4 +15,6 @@
 
 - [**Severity System**](https://github.com/Coralise/CustomBansPlus/wiki/Severity-System)  
 
+- [**Config.yml**](https://github.com/Coralise/CustomBansPlus/wiki/config.yml)
+
 ***
