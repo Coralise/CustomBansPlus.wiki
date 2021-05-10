@@ -23,4 +23,4 @@ In the event of the command being abused by a player, staff members may use the 
 
 ![Blacklist](https://i.imgur.com/dAy2txZ.jpg)
 
-As of CBP v3.2.7, this feature is only available in the Local (YAML) Version. It will be polished and finalized before it is applied to the SQL version. More features are also being planned, such as a similar ```/bugreport <report>``` and report archiving.
+As of CBP v3.2.7, this feature is only available in the Local (YAML) Version. It will be polished and finalized before it is applied to the SQL version. More features are also being planned, such as a similar ```/bugreport <report>``` and report archiving. If you wish to suggest something about this or any of the plugin's features, you may do so in our discord server [here](discord.gg/invite/rsKMdtd7Sn).
