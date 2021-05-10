@@ -1,4 +1,3 @@
-### config.yml
 ```yaml
 #SQL CONFIGURATION - You may setup your Sql Database here.
 
