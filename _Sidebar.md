@@ -4,5 +4,5 @@
 - [All Plugin Commands](https://github.com/Coralise/CustomBansPlus/wiki/All-Commands)
 - [All Plugin Permissions](https://github.com/Coralise/CustomBansPlus/wiki/Permissions)
 - [Summary of Features](https://github.com/Coralise/CustomBansPlus/wiki/Summary-of-Features)
-  - [Report Function](https://github.com/Coralise/CustomBansPlus/wiki/Report-Function)
   - [Severity System](https://github.com/Coralise/CustomBansPlus/wiki/Severity-System)
+  - [Report Function](https://github.com/Coralise/CustomBansPlus/wiki/Report-Function)
