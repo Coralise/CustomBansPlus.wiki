@@ -14,15 +14,42 @@ cache:
   # Sends a notif message to admins when cache is being stored.
   notify-save: false
 
+# Set to true if you want to use punishments without reason, and false if you want to use the default reasons if reason is blank.
+toggle-no-reason: false
+
+# Add as many warn checkers as you want.
+# Format: %player%
+warn:
+  1:
+    warn-count: 3
+    console-commands:
+    - eco take %player% 500
+    - kick %player% Reached 3 warns.
+  2:
+    warn-count: 5
+    console-commands:
+    - ban %player% s1 Reached 5 warns.
+
+# Set enable-warn-titles to true if you want titles to appear on your warns.
+warn-title:
+  enable: true
+  warn-title: "&c&lYou have been warned!"
+  # Set to true if you want the warn reason as the subtitle.
+  custom-subtitle: false
+  warn-subtitle: "§fYou've been warned! Check your chat."
+
+updates:
+  # Set to true if you want op players to receive plugin update notifications.
+  notify: true
+  # Set intervals of when to check for updates. Follows the same duration patterns (Xs, Xm, Xh, Xd).
+  interval: 3h
+
 # ENCLOSE MESSAGES IN QUOTATIONS
 # Formats: %staff% %duration% %reason% %unban-date% %player% %timeleft% /n
 pages:
   tempban: "&c&lYou have been banned!/n/n&f You have been banned by &e&l%staff%&f for &e&l%duration% /n&f for the reason: /n &c%reason% /n/n&f Time remaining: %timeleft%"
   permban: "&c&lYou have been banned!/n/n&f You have been permanently banned by &e&l%staff% /n&f for the reason: /n &c%reason%"
   kick: "&c&lYou have been kicked!/n/n&f You have been kicked by &e&l%staff% /n&f for the reason: /n &c%reason%"
-
-# Set to true if you want to use punishments without reason, and false if you want to use the default reasons if reason is blank.
-toggle-no-reason: false
 
 # Formats: %staff% %duration% %reason% %unban-date% %player% %timeleft% /n
 announcers:
@@ -67,31 +94,4 @@ messages:
     blacklisted-message: "§cYou are blacklisted from using the report command."
     # Formats: %reporter% %reported% %report%
     staff-notify: "&a%reporter% has submitted a report against %reported%! Do /reports show %reported% to look into it. Report: %report%"
-
-# Add as many warn checkers as you want.
-# Format: %player%
-warn:
-  1:
-    warn-count: 3
-    console-commands:
-    - eco take %player% 500
-    - kick %player% Reached 3 warns.
-  2:
-    warn-count: 5
-    console-commands:
-    - ban %player% s1 Reached 5 warns.
-
-# Set enable-warn-titles to true if you want titles to appear on your warns.
-warn-title:
-  enable: true
-  warn-title: "&c&lYou have been warned!"
-  # Set to true if you want the warn reason as the subtitle.
-  custom-subtitle: false
-  warn-subtitle: "§fYou've been warned! Check your chat."
-
-updates:
-  # Set to true if you want op players to receive plugin update notifications.
-  notify: true
-  # Set intervals of when to check for updates. Follows the same duration patterns (Xs, Xm, Xh, Xd).
-  interval: 3h
 ```
