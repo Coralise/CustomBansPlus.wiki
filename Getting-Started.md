@@ -23,3 +23,7 @@ Note that directly editing the yaml files (aside from the config.yml file) in th
 
 ### **Softdependencies:**
 The plugin needs Vault plugin for the balance deduction (entirely optional).
+
+***
+
+To view the config.yml, click [here](https://github.com/Coralise/CustomBansPlus/wiki/config.yml).
