@@ -17,7 +17,7 @@
 * You may customize the above either through the config.yml file or in-game.
 * All Commands come with an **easy Tab Completion method**.
 * **User-friendly GUI** for most important commands.
-* A **Severity system** for punishment organization.
+* A **Severity system** for punishment organization. [Click here for more info.](https://github.com/Coralise/CustomBansPlus/wiki/Severity-System)
 * **Super easy setup**.
-* **Report Function**. A Report Feature where players can report other players, which notifies the staff team. Staff members can do /report list to see all submitted reports.
+* **Report Function**. A Report Feature where players can report other players, which notifies the staff team. Staff members can do /report list to see all submitted reports. [Click here for more info.](https://github.com/Coralise/CustomBansPlus/wiki/Report-Function)
 * **Premium and Cracked Server Compatibility**.
