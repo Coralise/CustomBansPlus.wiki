@@ -22,3 +22,9 @@
 - [**Severity System**](https://github.com/Coralise/CustomBansPlus/wiki/Severity-System)  
 
 ***
+
+## Video Showcase
+
+<figure class="video_container">
+  <iframe src="https://www.youtube.com/embed/fxvxKAw0tWI" frameborder="0" allowfullscreen="true"> </iframe>
+</figure>
