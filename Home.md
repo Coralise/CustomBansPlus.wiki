@@ -23,8 +23,6 @@
 
 ***
 
-## Video Showcase
-
-<figure class="video_container">
-  <iframe src="https://www.youtube.com/embed/fxvxKAw0tWI" frameborder="0" allowfullscreen="true"> </iframe>
-</figure>
+## Video Showcase  
+[![Video Showcase](https://i.imgur.com/qNc0RIE.jpg)](https://www.youtube.com/watch?v=fxvxKAw0tWI)
+  
