@@ -95,3 +95,5 @@ messages:
     # Formats: %reporter% %reported% %report%
     staff-notify: "&a%reporter% has submitted a report against %reported%! Do /reports show %reported% to look into it. Report: %report%"
 ```
+
+![Color Codes](https://static.planetminecraft.com/files/resource_media/screenshot/1807/example2-1518839184.png)
