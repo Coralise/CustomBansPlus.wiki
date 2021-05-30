@@ -1,6 +1,6 @@
 ```yaml
 #SQL CONFIGURATION - You may setup your Sql Database here.
-
+# The YML Files aside from the config.yml is only used in the local version, so you may freely remove them if you use this version.
 sql:
   enable: false
   host:
@@ -8,25 +8,31 @@ sql:
   user:
   pass:
 
+# Note: If both are set to false, the plugin will default to interval saving at a 15 minute duration.
 cache:
-  # Data saves when N number of new players join.
-  save-at: 100
   # Sends a notif message to admins when cache is being stored.
   notify-save: false
+  # Data saves when N number of new players join.
+  fixed-amount:
+    enable: true
+    save-at: 100
+  # Data saves every N duration.
+  intervals:
+    enable: true
+    save-at: 15m
 
 # Set to true if you want to use punishments without reason, and false if you want to use the default reasons if reason is blank.
 toggle-no-reason: false
 
 # Add as many warn checkers as you want.
+# Order of commands executed is top to bottom.
 # Format: %player%
 warn:
-  1:
-    warn-count: 3
+  3:
     console-commands:
     - eco take %player% 500
     - kick %player% Reached 3 warns.
-  2:
-    warn-count: 5
+  5:
     console-commands:
     - ban %player% s1 Reached 5 warns.
 
@@ -91,7 +97,7 @@ messages:
   unmuted-message: "&aYou are now unmuted."
   report:
     report-successful: "&aReport successful! The staff team has been notified of your report, please expect a response soon."
-    blacklisted-message: "§cYou are blacklisted from using the report command."
+    blacklisted-message: "&cYou are blacklisted from using the report command."
     # Formats: %reporter% %reported% %report%
     staff-notify: "&a%reporter% has submitted a report against %reported%! Do /reports show %reported% to look into it. Report: %report%"
 ```
