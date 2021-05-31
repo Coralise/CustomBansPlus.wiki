@@ -19,7 +19,7 @@ Note that directly editing the yaml files (aside from the config.yml file) in th
 2. Place the jar file in your plugins folder.
 5. You're all set!
 
-**v3.2.11 and below:**  
+**v3.2.10 and below:**  
 At the first launch, the plugin will only create a config.yml and disables itself. In there, you can toggle and input your SQL Database (optional), as well as configure any in-game messages you want.
 Restart the server to continue its installation. Remember to save config.yml if you did any changes.
 
