@@ -1,6 +1,6 @@
 ```yaml
-#SQL CONFIGURATION - You may setup your Sql Database here.
-# The YML Files aside from the config.yml is only used in the local version, so you may freely remove them if you use this version.
+#MYSQL CONFIGURATION - You may setup your MySql Database here.
+# You may delete the .db file if you use this version.
 sql:
   enable: false
   host:
@@ -23,6 +23,8 @@ cache:
 
 # Set to true if you want to use punishments without reason, and false if you want to use the default reasons if reason is blank.
 toggle-no-reason: false
+# Set to true if you want to force use the preset severity reason regardless if the sender inputted their own reason or not.
+force-severity-reason: false
 
 # Add as many warn checkers as you want.
 # Order of commands executed is top to bottom.
