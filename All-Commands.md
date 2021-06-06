@@ -35,3 +35,4 @@
 | /reports show \<player\>                                       |             | Opens a GUI containing all reports made towards the player.                                      |
 | /reports list                                                |             | Opens a GUI listing all reports that are made.                                                   |
 | /reports blacklist \<add/remove\> \<player\>                     |             | Adds or removes player from the reports blacklist, disabling them from using the report command. |
+| /banlist | | Shows all banned players grouped by ban type. |
