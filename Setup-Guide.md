@@ -41,3 +41,5 @@ Example: `custombansplus.ban.limit.30d` will cap the staff member's max duration
 `custombansplus.reports.notify` will notify staff members when a report is submitted, as well as inform them of any pending reports when they join the server.  
   
 `custombansplus.reports.delete` will give them the ability to delete reports in the reports GUI.
+***
+You may see all the plugin's permissions as well as their brief descriptions [**here**](https://github.com/Coralise/CustomBansPlus/wiki/Permissions).
