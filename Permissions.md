@@ -15,3 +15,12 @@
 | custombansplus.report         | Report Permission.                            | true    |
 | custombansplus.reports        | Reports (staff) Permission.                   | op      |
 | custombansplus.reports.notify | Notifies player when a report is submitted.   | op      |
+| custombansplus.reports.delete | Gives player access to deleting reports. | op |
+| custombansplus.ban.values.severities | Gives player access to using severity values. | op |
+| custombansplus.<ban/mute>.values.duration | Gives player access to using duration values. | op |
+| custombansplus.<ban/mute>.values.permanent | Gives player access to using permanent values. | op |
+| custombansplus.<ban/mute>.values.all | Gives player access to all values stated above. | op |
+| custombansplus.<ban/mute>.limit.<any duration> | Caps the player's duration value to the desired duration. | op |
+| custombansplus.<ban/mute>.limit.unlimited | Does not limit the player's duration values. | op |
+| custombansplus.readannouncements | Allows player to see announcers. | true |
+| custombansplus.login.notify.banned | Notifies player when a player joins with banned alt accounts. | op |
