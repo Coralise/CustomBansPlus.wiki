@@ -20,7 +20,7 @@ Exclusively, for bans, `custombansplus.ban.values.severities` will give them acc
 **Note:** The staff member will be able to access and use every severity if they have the permission, regardless of their duration.  
   
 ## Limitations
-Next, you will then set up the limits of their duration. you can do this by doing `custombansplus.(x).limit.` followed by the desired duration you want to limit.  
+Next, you will then set up the limits of their duration. You can achieve this by doing `custombansplus.(x).limit.` followed by the desired duration you want to limit.  
 Example: `custombansplus.ban.limit.30d` will cap the staff member's max duration at 30d. If they entered a value higher than that, it will automatically change to their max cap, or in this case, 30d.  
   
 `custombansplus.(x).limit.unlimited` will give them no limit in their durations.  
