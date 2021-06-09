@@ -19,6 +19,8 @@
 
 - [**Report Function**](https://github.com/Coralise/CustomBansPlus/wiki/Report-Function)  
 
+- [**Setup Guide**](https://github.com/Coralise/CustomBansPlus/wiki/Setup-Guide)  
+
 - [**Severity System**](https://github.com/Coralise/CustomBansPlus/wiki/Severity-System)  
 
 ***
