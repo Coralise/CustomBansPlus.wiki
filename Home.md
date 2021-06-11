@@ -23,6 +23,8 @@
 
 - [**Severity System**](https://github.com/Coralise/CustomBansPlus/wiki/Severity-System)  
 
+- [**MC Version Downloads**](https://github.com/Coralise/CustomBansPlus/wiki/Previous-MC-Version-Downloads)  
+
 ***
 
 ## Video Showcase  
