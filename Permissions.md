@@ -24,5 +24,7 @@
 | custombansplus.<ban/mute>.limit.unlimited | Does not limit the player's duration values. | op |
 | custombansplus.readannouncements | Allows player to see announcers. | true |
 | custombansplus.login.notify.banned | Notifies player when a player joins with banned alt accounts. | op |
+| custombansplus.history.players | Allows player to use /hist command. | op |
+| custombansplus.history.staff | Allows player to use /staffhist command. | op |
 ***
 Learn how to set up your staff members' permissions [**here**](https://github.com/Coralise/CustomBansPlus/wiki/Setup-Guide)!
