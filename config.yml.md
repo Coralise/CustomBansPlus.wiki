@@ -7,6 +7,8 @@ sql:
   port:
   user:
   pass:
+  database-name: "custombansplus"
+  useSSL: false
 
 # Note: If both are set to false, the plugin will default to interval saving at a 15 minute duration.
 cache:
@@ -52,56 +54,10 @@ updates:
   # Set intervals of when to check for updates. Follows the same duration patterns (Xs, Xm, Xh, Xd).
   interval: 3h
 
-# ENCLOSE MESSAGES IN QUOTATIONS
-# Formats: %staff% %duration% %reason% %unban-date% %player% %timeleft% /n
-pages:
-  tempban: "&c&lYou have been banned!/n/n&f You have been banned by &e&l%staff%&f for &e&l%duration% /n&f for the reason: /n &c%reason% /n/n&f Time remaining: %timeleft%"
-  permban: "&c&lYou have been banned!/n/n&f You have been permanently banned by &e&l%staff% /n&f for the reason: /n &c%reason%"
-  kick: "&c&lYou have been kicked!/n/n&f You have been kicked by &e&l%staff% /n&f for the reason: /n &c%reason%"
-
-# Formats: %staff% %duration% %reason% %unban-date% %player% %timeleft% /n
-announcers:
-  tempban: "&c&l%player%&f has been banned by &e&l%staff%&f for &c&l%duration%&f for: &c%reason%"
-  permban: "&c&l%player%&f has been &c&lPermanently Banned&f by &e&l%staff%&f for: &c%reason%"
-  tempipban: "&c&l%player%&f has been ip banned by &e&l%staff%&f for &c&l%duration%&f for: &c%reason%"
-  permipban: "&c&l%player%&f has been permanently ip banned by &e&l%staff%&f for: &c%reason%"
-  kick: "&c&l%player%&f has been kicked by &e&l%staff%&f for: &c%reason%"
-  warn: "&c&l%player%&f has been warned by &e&l%staff%&f for: &c%reason%"
-  mute: "&c&l%player%&f has been muted by &e&l%staff%&f for &c&l%duration%&f for: &c%reason%"
-  unban: "&e&l%staff%&f unbanned &c&l%player%."
-  unmute: "&e&l%staff%&f unmuted &c&l%player%."
-  tempbanNoRsn: "&c&l%player%&f has been banned by &e&l%staff%&f for &c&l%duration%"
-  permbanNoRsn: "&c&l%player%&f has been &c&lPermanently Banned&f by &e&l%staff%&f"
-  tempipbanNoRsn: "&c&l%player%&f has been ip banned by &e&l%staff%&f for &c&l%duration%"
-  permipbanNoRsn: "&c&l%player%&f has been permanently ip banned by &e&l%staff%"
-  kickNoRsn: "&c&l%player%&f has been kicked by &e&l%staff%"
-  warnNoRsn: "&c&l%player%&f has been warned by &e&l%staff%"
-  muteNoRsn: "&c&l%player%&f has been muted by &e&l%staff%&f for &c&l%duration%"
-  # Severity Number Format: %sevnum%
-  severity:
-    tempban: "&c&l%player%&f has been banned by &e&l%staff%&f with &eSeverity &f#&c&l%sevnum%&f for: &c%reason%"
-    permban: "&c&l%player%&f has been &c&lPermanently Banned&f by &e&l%staff%&f with &eSeverity &f#&c&l%sevnum%&f for: &c%reason%"
-    tempipban: "&c&l%player%&f has been ip banned by &e&l%staff%&f with &eSeverity &f#&c&l%sevnum%&f for: &c%reason%"
-    permipban: "&c&l%player%&f has been permanently ip banned by &e&l%staff%&f with &eSeverity &f#&c&l%sevnum%&f for: &c%reason%"
-    tempbanNoRsn: "&c&l%player%&f has been banned by &e&l%staff%&f with &eSeverity &f#&c&l%sevnum%&f"
-    permbanNoRsn: "&c&l%player%&f has been &c&lPermanently Banned&f by &e&l%staff%&f with &eSeverity &f#&c&l%sevnum%&f"
-    tempipbanNoRsn: "&c&l%player%&f has been ip banned by &e&l%staff%&f with &eSeverity &f#&c&l%sevnum%&f"
-    permipbanNoRsn: "&c&l%player%&f has been permanently ip banned by &e&l%staff% with &eSeverity &f#&c&l%sevnum%&f"
-
-defaults:
-  reason: Struck by the Hammer!
-  mute-reason: The Mute Mallet has spoken!
-  warn-reason: You have been warned!
-
-messages:
-  # Format: %timeleft%
-  muted-player: "&cYou are muted! Time remaining: &f%timeleft%"
-  unmuted-message: "&aYou are now unmuted."
-  report:
-    report-successful: "&aReport successful! The staff team has been notified of your report, please expect a response soon."
-    blacklisted-message: "&cYou are blacklisted from using the report command."
-    # Formats: %reporter% %reported% %report%
-    staff-notify: "&a%reporter% has submitted a report against %reported%! Do /reports show %reported% to look into it. Report: %report%"
+# Logs to the console when a ban or mute has been lifted (i.e. served their sentences).
+log:
+  ban-lifts: false
+  mute-lifts: false
 ```
 ### Codes
 ![Color Codes](https://static.planetminecraft.com/files/resource_media/screenshot/1807/example2-1518839184.png)
