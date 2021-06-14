@@ -3,6 +3,7 @@
 - [Getting Started](https://github.com/Coralise/CustomBansPlus/wiki/Getting-Started)
   - [Setup Guide](https://github.com/Coralise/CustomBansPlus/wiki/Setup-Guide)
   - [Configuration Files](https://github.com/Coralise/CustomBansPlus/wiki/Configuration-Files)
+  - [Message Translations](https://github.com/Coralise/CustomBansPlus/wiki/messages.yml-Translations)
 - [All Plugin Commands](https://github.com/Coralise/CustomBansPlus/wiki/All-Commands)
 - [All Plugin Permissions](https://github.com/Coralise/CustomBansPlus/wiki/Permissions)
 - [Summary of Features](https://github.com/Coralise/CustomBansPlus/wiki/Summary-of-Features)
