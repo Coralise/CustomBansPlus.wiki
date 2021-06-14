@@ -1,3 +1,4 @@
+## config.yml
 ```yaml
 #MYSQL CONFIGURATION - You may setup your MySql Database here.
 # You may delete the .db file if you use this version.
