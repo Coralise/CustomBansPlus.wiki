@@ -60,5 +60,87 @@ log:
   ban-lifts: false
   mute-lifts: false
 ```
+## messages.yml
+```yaml
+# ALWAYS ENCLOSE MESSAGES IN QUOTATIONS
+
+silent-prefix: "&a&lSilent: &r"
+severity-alias-error: "&cAlias &f%alias% &calready exists for Severity No. %sevnum%. Ignoring this alias."
+player-instance-warning: "&eWarning: &cPlayer %username% has never entered the server prior to the plugin's first installment. The player will be saved, but will currently not have an IP. Action will continue as usual."
+duration-accepted-values: "&eAccepted values: &dperm or Xd Xh Xm Xs (You may combine them, i.e. 1d6h30m)\n&eEnter new duration:"
+balance-reduction-accepted-values: "&eAccepted values: &dRational Numbers and Percentages\n&eEnter new Balance Deduction Value:"
+console-cmds-desc: "&eCommand without /. Separate each with comma (commandx,commandy). Enter player as \"&d%player%&e\" (reset %player%). Enter \"clear\" to clear commands. Type \"cancel\" to cancel action.\n&eEnter new Console Commands:"
+alias-desc: "&eEnter new severity aliases. Separate each with comma (alias1,alias2). Enter \"clear\" to clear aliases. Type \"cancel\" to cancel action."
+severity-fixed-reason-desc: "&eEnter new Fixed Reason. Enter &dcancel&e to cancel action."
+
+# MessageFormats: %staff% %duration% %reason% %unban-date% %player% %timeleft% /n
+pages:
+  tempban:
+  - "&c&lYou have been banned!"
+  - ""
+  - "&f You have been banned by &e&l%staff%&f for &e&l%duration%"
+  - "&f for the reason:"
+  - "&c%reason%"
+  - ""
+  - "&fTime remaining: %timeleft%"
+
+  permban:
+  - "&c&lYou have been banned!"
+  - ""
+  - "&f You have been permanently banned by &e&l%staff%"
+  - "&f for the reason:"
+  - "&c%reason%"
+
+  kick:
+  - "&c&lYou have been kicked!"
+  - ""
+  - "&f You have been kicked by &e&l%staff%"
+  - "&f for the reason:"
+  - "&c%reason%"
+
+# Formats: %staff% %duration% %reason% %unban-date% %player% %timeleft% /n
+announcers:
+  tempban: "&c&l%player%&f has been banned by &e&l%staff%&f for &c&l%duration%&f for: &c%reason%"
+  permban: "&c&l%player%&f has been &c&lPermanently Banned&f by &e&l%staff%&f for: &c%reason%"
+  tempipban: "&c&l%player%&f has been ip banned by &e&l%staff%&f for &c&l%duration%&f for: &c%reason%"
+  permipban: "&c&l%player%&f has been permanently ip banned by &e&l%staff%&f for: &c%reason%"
+  kick: "&c&l%player%&f has been kicked by &e&l%staff%&f for: &c%reason%"
+  warn: "&c&l%player%&f has been warned by &e&l%staff%&f for: &c%reason%"
+  mute: "&c&l%player%&f has been muted by &e&l%staff%&f for &c&l%duration%&f for: &c%reason%"
+  unban: "&e&l%staff%&f unbanned &c&l%player%."
+  unmute: "&e&l%staff%&f unmuted &c&l%player%."
+  tempbanNoRsn: "&c&l%player%&f has been banned by &e&l%staff%&f for &c&l%duration%"
+  permbanNoRsn: "&c&l%player%&f has been &c&lPermanently Banned&f by &e&l%staff%&f"
+  tempipbanNoRsn: "&c&l%player%&f has been ip banned by &e&l%staff%&f for &c&l%duration%"
+  permipbanNoRsn: "&c&l%player%&f has been permanently ip banned by &e&l%staff%"
+  kickNoRsn: "&c&l%player%&f has been kicked by &e&l%staff%"
+  warnNoRsn: "&c&l%player%&f has been warned by &e&l%staff%"
+  muteNoRsn: "&c&l%player%&f has been muted by &e&l%staff%&f for &c&l%duration%"
+  # Severity Number Format: %sevnum%
+  severity:
+    tempban: "&c&l%player%&f has been banned by &e&l%staff%&f with &eSeverity &f#&c&l%sevnum%&f for: &c%reason%"
+    permban: "&c&l%player%&f has been &c&lPermanently Banned&f by &e&l%staff%&f with &eSeverity &f#&c&l%sevnum%&f for: &c%reason%"
+    tempipban: "&c&l%player%&f has been ip banned by &e&l%staff%&f with &eSeverity &f#&c&l%sevnum%&f for: &c%reason%"
+    permipban: "&c&l%player%&f has been permanently ip banned by &e&l%staff%&f with &eSeverity &f#&c&l%sevnum%&f for: &c%reason%"
+    tempbanNoRsn: "&c&l%player%&f has been banned by &e&l%staff%&f with &eSeverity &f#&c&l%sevnum%&f"
+    permbanNoRsn: "&c&l%player%&f has been &c&lPermanently Banned&f by &e&l%staff%&f with &eSeverity &f#&c&l%sevnum%&f"
+    tempipbanNoRsn: "&c&l%player%&f has been ip banned by &e&l%staff%&f with &eSeverity &f#&c&l%sevnum%&f"
+    permipbanNoRsn: "&c&l%player%&f has been permanently ip banned by &e&l%staff% with &eSeverity &f#&c&l%sevnum%&f"
+
+# Format: %timeleft%
+muted-player: "&cYou are muted! Time remaining: &f%timeleft%"
+unmuted-message: "&aYou are now unmuted."
+
+report:
+  report-successful: "&aReport successful! The staff team has been notified of your report, please expect a response soon."
+  blacklisted-message: "&cYou are blacklisted from using the report command."
+  # Formats: %reporter% %reported% %report%
+  staff-notify: "&a%reporter% has submitted a report against %reported%! Do /reports show %reported% to look into it. Report: %report%"
+
+defaults:
+  reason: Struck by the Ban Hammer!
+  mute-reason: The Mute Mallet has spoken!
+  warn-reason: You have been warned!
+```
 ### Codes
 ![Color Codes](https://static.planetminecraft.com/files/resource_media/screenshot/1807/example2-1518839184.png)
