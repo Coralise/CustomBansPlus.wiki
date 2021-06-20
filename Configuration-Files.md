@@ -10,6 +10,7 @@ sql:
   pass:
   database-name: "custombansplus"
   useSSL: false
+  allowPublicKeyRetrieval: false
 
 # Note: If both are set to false, the plugin will default to interval saving at a 15 minute duration.
 cache:
