@@ -7,7 +7,7 @@ This handy feature will help keep track of reports made by players. All they hav
 Staff members (or people with the ```custombansplus.reports.notify```) will receive a message stating that a report has just been submitted.
 
 ![Staff Notification](https://i.imgur.com/a3DBZhW.jpg)  
-_Every message is editable in the config.yml._
+_Every message is editable in the messages.yml._
 
 If they have the ```custombansplus.reports``` permission, they can then check out the reported player by doing ```/reports show <player>``` or check out every report submitted by doing ```/reports list```.
 
