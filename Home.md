@@ -9,21 +9,17 @@
 
 ***
 
-- [**Getting Started**](https://github.com/Coralise/CustomBansPlus/wiki/Getting-Started)
-
-- [**Config.yml**](https://github.com/Coralise/CustomBansPlus/wiki/config.yml)  
-
-- [**Full List of Commands**](https://github.com/Coralise/CustomBansPlus/wiki/All-Commands)  
-
-- [**Full List of Permissions**](https://github.com/Coralise/CustomBansPlus/wiki/Permissions)  
-
-- [**Report Function**](https://github.com/Coralise/CustomBansPlus/wiki/Report-Function)  
-
-- [**Setup Guide**](https://github.com/Coralise/CustomBansPlus/wiki/Setup-Guide)  
-
-- [**Severity System**](https://github.com/Coralise/CustomBansPlus/wiki/Severity-System)  
-
-- [**MC Version Downloads**](https://github.com/Coralise/CustomBansPlus/wiki/Previous-MC-Version-Downloads)  
+- [Home](https://github.com/Coralise/CustomBansPlus/wiki)
+- [Getting Started](https://github.com/Coralise/CustomBansPlus/wiki/Getting-Started)
+  - [Setup Guide](https://github.com/Coralise/CustomBansPlus/wiki/Setup-Guide)
+  - [Configuration Files](https://github.com/Coralise/CustomBansPlus/wiki/Configuration-Files)
+  - [Message Translations](https://github.com/Coralise/CustomBansPlus/wiki/messages.yml-Translations)
+- [All Plugin Commands](https://github.com/Coralise/CustomBansPlus/wiki/All-Commands)
+- [All Plugin Permissions](https://github.com/Coralise/CustomBansPlus/wiki/Permissions)
+- [Summary of Features](https://github.com/Coralise/CustomBansPlus/wiki/Summary-of-Features)
+  - [Severity System](https://github.com/Coralise/CustomBansPlus/wiki/Severity-System)
+  - [Report Function](https://github.com/Coralise/CustomBansPlus/wiki/Report-Function)
+- [MC Version Downloads](https://github.com/Coralise/CustomBansPlus/wiki/Previous-MC-Version-Downloads)
 
 ***
 
