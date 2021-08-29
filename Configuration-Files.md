@@ -2,7 +2,7 @@
 ```yaml
 #MYSQL CONFIGURATION - You may setup your MySql Database here.
 # You may delete the .db file if you use this version.
-sql:
+mysql:
   enable: false
   host:
   port:
@@ -12,9 +12,12 @@ sql:
   useSSL: false
   allowPublicKeyRetrieval: false
 
+# Changes the display name of your console. For example, when you ban a player using the console, it'll substitute, save, and display the name below instead of just "CONSOLE."
+console-name: "The Great Console"
+
 # Note: If both are set to false, the plugin will default to interval saving at a 15 minute duration.
 cache:
-  # Sends a notif message to admins when cache is being stored.
+ # Sends a notif message to admins when cache is being stored.
   notify-save: false
   # Data saves when N number of new players join.
   fixed-amount:
@@ -36,11 +39,11 @@ force-severity-reason: false
 warn:
   3:
     console-commands:
-    - eco take %player% 500
+   - eco take %player% 500
     - kick %player% Reached 3 warns.
   5:
     console-commands:
-    - ban %player% s1 Reached 5 warns.
+   - ban %player% s1 Reached 5 warns.
 
 # Set enable-warn-titles to true if you want titles to appear on your warns.
 warn-title:
@@ -51,7 +54,7 @@ warn-title:
   warn-subtitle: "§fYou've been warned! Check your chat."
 
 updates:
-  # Set to true if you want op players to receive plugin update notifications.
+ # Set to true if you want op players to receive plugin update notifications.
   notify: true
   # Set intervals of when to check for updates. Follows the same duration patterns (Xs, Xm, Xh, Xd).
   interval: 3h
