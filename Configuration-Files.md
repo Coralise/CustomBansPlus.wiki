@@ -12,12 +12,16 @@ mysql:
   useSSL: false
   allowPublicKeyRetrieval: false
 
+
+
 # Changes the display name of your console. For example, when you ban a player using the console, it'll substitute, save, and display the name below instead of just "CONSOLE."
 console-name: "The Great Console"
 
+
+
 # Note: If both are set to false, the plugin will default to interval saving at a 15 minute duration.
 cache:
- # Sends a notif message to admins when cache is being stored.
+  # Sends a notif message to admins when cache is being stored.
   notify-save: false
   # Data saves when N number of new players join.
   fixed-amount:
@@ -28,10 +32,14 @@ cache:
     enable: true
     save-at: 15m
 
+
+
 # Set to true if you want to use punishments without reason, and false if you want to use the default reasons if reason is blank.
 toggle-no-reason: false
 # Set to true if you want to force use the preset severity reason regardless if the sender inputted their own reason or not.
 force-severity-reason: false
+
+
 
 # Add as many warn checkers as you want.
 # Order of commands executed is top to bottom.
@@ -39,11 +47,13 @@ force-severity-reason: false
 warn:
   3:
     console-commands:
-   - eco take %player% 500
+    - eco take %player% 500
     - kick %player% Reached 3 warns.
   5:
     console-commands:
-   - ban %player% s1 Reached 5 warns.
+    - ban %player% s1 Reached 5 warns.
+
+
 
 # Set enable-warn-titles to true if you want titles to appear on your warns.
 warn-title:
@@ -53,11 +63,28 @@ warn-title:
   custom-subtitle: false
   warn-subtitle: "§fYou've been warned! Check your chat."
 
+
+
+# Input your server's whisper or communication commands. A muted player will not be able to use these commands.
+whisper-commands:
+  - "tell"
+  - "whisper"
+  - "w"
+  - "msg"
+  - "localchat"
+  - "lc"
+  - "factionchat"
+  - "fc"
+
+  
+
 updates:
- # Set to true if you want op players to receive plugin update notifications.
+  # Set to true if you want op players to receive plugin update notifications.
   notify: true
   # Set intervals of when to check for updates. Follows the same duration patterns (Xs, Xm, Xh, Xd).
   interval: 3h
+
+
 
 # Logs to the console when a ban or mute has been lifted (i.e. served their sentences).
 log:
