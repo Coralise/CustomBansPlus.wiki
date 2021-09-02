@@ -1,6 +1,6 @@
 # DiscordSRV Setup Guide
 ## Simple Messages
-Channel Name: CustomBansPlus
+Channel Name: CustomBansPlus  
 Insert `"CustomBansPlus": "<Disc Channel ID>"` into the `Channels:` key in DiscordSRV's config.yml.  
   
 ![](https://i.imgur.com/tElqw1r.jpeg)  
