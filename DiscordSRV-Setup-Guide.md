@@ -81,9 +81,11 @@ To achieve this, open up DiscordSRV's alerts.yml and insert the following under 
       Name: "${#event.getStaffName()} warned ${#event.getPlayerName()}\nReason: ${#event.getReason()}"
 ```
   
-You may choose to edit the `Color:`, `ImageUrl:`, and `Name:` freely. Editing anything else is discouraged, unless you know what you're doing.  
-  
 Afterwards, add `Ban, IPBan, Mute, Kick, Warn, Unban, and Unmute` channels to DiscordSRV's config.yml `Channels:` key just like in the Simple Messages section.  
+  
+![](https://i.imgur.com/0X72NVu.jpeg)  
+  
+You may choose to edit the `Color:`, `ImageUrl:`, and `Name:` freely. Editing anything else is discouraged, unless you know what you're doing.  
   
 The following are the available placeholders:
 ```
