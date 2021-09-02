@@ -9,7 +9,6 @@
 
 ***
 
-- [Home](https://github.com/Coralise/CustomBansPlus/wiki)
 - [Getting Started](https://github.com/Coralise/CustomBansPlus/wiki/Getting-Started)
   - [Setup Guide](https://github.com/Coralise/CustomBansPlus/wiki/Setup-Guide)
   - [Configuration Files](https://github.com/Coralise/CustomBansPlus/wiki/Configuration-Files)
@@ -20,6 +19,7 @@
   - [Severity System](https://github.com/Coralise/CustomBansPlus/wiki/Severity-System)
   - [Report Function](https://github.com/Coralise/CustomBansPlus/wiki/Report-Function)
 - [MC Version Downloads](https://github.com/Coralise/CustomBansPlus/wiki/Previous-MC-Version-Downloads)
+- [DiscordSRV Setup Guide](https://github.com/Coralise/CustomBansPlus/wiki/DiscordSRV-Setup-Guide)
 
 ***
 
