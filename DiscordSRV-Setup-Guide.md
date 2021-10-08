@@ -1,4 +1,5 @@
 # DiscordSRV Setup Guide
+There are two types you may use, and these are the **Simple Messages** and the **Alert Messages**. You may find how to setup either down below.
 ## Simple Messages
 Channel Name: CustomBansPlus  
 Insert `"CustomBansPlus": "<Disc Channel ID>"` into the `Channels:` key in DiscordSRV's config.yml.  
