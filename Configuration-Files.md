@@ -172,6 +172,16 @@ defaults:
   reason: Struck by the Ban Hammer!
   mute-reason: The Mute Mallet has spoken!
   warn-reason: You have been warned!
+
+duration:
+  second: "Second"
+  seconds: "Seconds"
+  minute: "Minute"
+  minutes: "Minutes"
+  hour: "Hour"
+  hours: "Hours"
+  day: "Day"
+  days: "Days"
 ```
 ### Codes
 ![Color Codes](https://static.planetminecraft.com/files/resource_media/screenshot/1807/example2-1518839184.png)
