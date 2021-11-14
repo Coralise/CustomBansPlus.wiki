@@ -1,4 +1,4 @@
-![Custom Bans Plus](https://i.imgur.com/MjrIuHQ.jpg)
+![Custom Bans Plus](https://i.ibb.co/G9S0RGm/new-title.png)
 ![Wiki](https://i.imgur.com/36xG6nr.png)
 
 ***
