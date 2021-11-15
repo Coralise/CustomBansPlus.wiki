@@ -22,6 +22,7 @@ e.g. `%cbp_ban_coralise_isbanned` or `%cbp_ban_x_isbanned%`
   %cbp_mute_player_unmutedate% -- Returns the exact unmute date. Returns N/A if player is not muted.
   %cbp_mute_player_date% -- Returns the date when the player was muted. Returns N/A if player is not muted.
   %cbp_mute_player_timeleft% -- Returns the remaining time of player's mute duration. Returns N/A if player is not muted.
+
   %cbp_kick_player_waskicked% -- Returns true if the player was kicked the past second, false if not.
   %cbp_kick_player_staff% -- Returns the staff responsible of the kick. Returns N/A if player was not kicked.
   %cbp_kick_player_reason% -- Returns the reason of the kick. Returns N/A if player was not kicked.
