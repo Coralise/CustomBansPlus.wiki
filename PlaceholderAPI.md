@@ -25,6 +25,7 @@ e.g. `%cbp_ban_coralise_isbanned` or `%cbp_ban_x_isbanned%`
   %cbp_kick_player_waskicked% -- Returns true if the player was kicked the past second, false if not.
   %cbp_kick_player_staff% -- Returns the staff responsible of the kick. Returns N/A if player was not kicked.
   %cbp_kick_player_reason% -- Returns the reason of the kick. Returns N/A if player was not kicked.
+
   %cbp_size_bans% -- Returns the number of active bans.
   %cbp_size_mutes% -- Returns the number of active mutes.
   ```
