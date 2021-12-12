@@ -2,7 +2,7 @@
   
 Replace `player` with the player's name, or `x` to use the local player.  
   
-e.g. `%cbp_ban_coralise_isbanned` or `%cbp_ban_x_isbanned%`
+e.g. `%cbp_ban_coralise_isbanned%` or `%cbp_ban_x_isbanned%`
   
   ```
   %cbp_ban_player_isbanned% -- Returns true if player is banned, false if not.
