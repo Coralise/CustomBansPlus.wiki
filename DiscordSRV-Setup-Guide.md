@@ -15,9 +15,11 @@ An example of an alert would be:
   
 ![](https://i.imgur.com/geyB7PS.jpeg)  
   
-First, add `Ban, IPBan, Mute, Kick, Warn, Unban, and Unmute` channels to DiscordSRV's config.yml `Channels:` key just like in the Simple Messages section.  
+First, add `Ban, IPBan, Mute, Kick, Warn, Unban, Unmute, and Report` channels to DiscordSRV's config.yml `Channels:` key just like in the Simple Messages section.  
   
 ![](https://i.imgur.com/0X72NVu.jpeg)  
+
+  Note that the **Report** Alert is meant to be seen by staff members only, so don't forget to assign a separate channel to it. You can still add it to the same channel as the others if you want to make it public.  
   
 Next, open up DiscordSRV's alerts.yml and insert the following under the `Alerts:` key and on the same margin (without indents):  
 ### [Template 1](https://drive.google.com/file/d/1_26JS4GA6Js1TgaWxcCeBF1PbM--D-IK/view?usp=sharing)  
