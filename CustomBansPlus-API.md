@@ -6,9 +6,9 @@ To include the CBP API to your project, you simply need to add the CBP jar file 
     <dependency>
       <groupId>me.coralise</groupId>
       <artifactId>custombansplus</artifactId>
-      <version>3.3.15.2</version>
+      <version>3.3.17</version>
       <scope>system</scope>
-      <systemPath>${project.basedir}/src/main/resources/custombansplus-3.3.15.2.jar</systemPath>
+      <systemPath>${project.basedir}/src/main/resources/custombansplus-3.3.17.jar</systemPath>
     </dependency>
 ```
 After that, you should be good to go.  
