@@ -26,5 +26,6 @@
 | custombansplus.login.notify.banned | Notifies player when a player joins with banned alt accounts. | op |
 | custombansplus.history.players | Allows player to use /hist command. | op |
 | custombansplus.history.staff | Allows player to use /staffhist command. | op |
+| custombansplus.history.delete | Allows player to delete records in the /hist command. | op |
 ***
 Learn how to set up your staff members' permissions [**here**](https://github.com/Coralise/CustomBansPlus/wiki/Setup-Guide)!
