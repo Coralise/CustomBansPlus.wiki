@@ -2,7 +2,7 @@
   
 When you have downloaded the file, add it to the plugin's data folder and change it's name to `messages.yml`.  
   
-Current messages.yml version: **v3.3.7**
+Current messages.yml version: **v3.3.7 (OUTDATED)**
   
 - [**English**](https://drive.google.com/file/d/1HLUmiNFfJZobJ-7VURlLzeORBd8w1zbr/view?usp=sharing)  
   
