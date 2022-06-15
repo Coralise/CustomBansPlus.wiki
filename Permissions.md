@@ -23,6 +23,7 @@
 | custombansplus.<ban/mute>.limit.[max_duration] | Caps the player's duration value to the desired duration. E.g. custombansplus.ban.limit.2h30m will limit player's ban duration to only 2 hours 30 minutes.| op |
 | custombansplus.<ban/mute>.limit.unlimited | Does not limit the player's duration values. | op |
 | custombansplus.readannouncements | Allows player to see announcers. | true |
+| custombansplus.readsilentannouncements | Allows player to see silent announcers. | op |
 | custombansplus.login.notify.banned | Notifies player when a player joins with banned alt accounts. | op |
 | custombansplus.history.players | Allows player to use /hist command. | op |
 | custombansplus.history.staff | Allows player to use /staffhist command. | op |
