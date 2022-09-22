@@ -25,12 +25,8 @@
 | /custombans kickpage test                                    | /cb, /cbp   | Mock kicks the sender's connection. Use to test out kick page.                                   |
 | /custombans defaultreason set                                | /cb, /cbp   | Sets a new default reason.                                                                       |
 | /custombans announcer \<ban/ipban/mute/warn/kick\> set         | /cb, /cbp   | Sets a new announcer.                                                                            |
-| /custombans announcer \<ban/ipban/mute/warn/kick\> test        | /cb, /cbp   | Tests the announcer on the sender.                                                               |
-| /severities help                                             | /sev, /sevs | opens up a help page.                                                                            |
-| /severities                                                  | /sev, /sevs | List all severities.                                                                             |
-| /severities add                                              | /sev, /sevs | Adds a new severity with default options.                                                        |
-| /severities delete \<number\>                                  | /sev, /sevs | Deletes an existing severity.                                                                    |
-| /severities edit \<number\> \<option\> \<value\>                   | /sev, /sevs | Edits an existing severity's value.                                                              |
+| /custombans announcer \<ban/ipban/mute/warn/kick\> test        | /cb, /cbp   | Tests the announcer on the sender.                                                           |
+| /banpresets                                                  | /bp, /banpreset | List and edit all ban presets.                                                                           |
 | /report \<player\> \<report\>                                    |             | Reports the player and notifies the staff team.                                                  |
 | /reports show \<player\>                                       |             | Opens a GUI containing all reports made towards the player.                                      |
 | /reports list                                                |             | Opens a GUI listing all reports that are made.                                                   |
