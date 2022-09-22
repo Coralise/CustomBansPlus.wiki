@@ -8,7 +8,7 @@
 - [All Plugin Permissions](https://github.com/Coralise/CustomBansPlus/wiki/Permissions)
 - [PlaceholderAPI](https://github.com/Coralise/CustomBansPlus/wiki/PlaceholderAPI)
 - [Summary of Features](https://github.com/Coralise/CustomBansPlus/wiki/Summary-of-Features)
-  - [Severity System](https://github.com/Coralise/CustomBansPlus/wiki/Severity-System)
+  - [Ban Preset System](https://github.com/Coralise/CustomBansPlus/wiki/Severity-System)
   - [Report Function](https://github.com/Coralise/CustomBansPlus/wiki/Report-Function)
 - [MC Version Downloads](https://github.com/Coralise/CustomBansPlus/wiki/Previous-MC-Version-Downloads)
 - [CBP API](https://github.com/Coralise/CustomBansPlus/wiki/CustomBansPlus-API)
