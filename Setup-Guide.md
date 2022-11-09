@@ -15,7 +15,7 @@ Afterwards, you will need to give them which ban values they can use. These are:
 `custombansplus.(x).values.permanent` to give them access to the permanent value.; and    
 `custombansplus.(x).values.all` to give them access to all of the above.  
   
-Exclusively, for bans, `custombansplus.ban.values.severities` will give them access to the severities. This still falls under the `all` permission.
+Exclusively, for bans, `custombansplus.ban.values.ban-presets` will give them access to the severities. This still falls under the `all` permission.
   
 **Note:** The staff member will be able to access and use every severity if they have the permission, regardless of their duration.  
   
