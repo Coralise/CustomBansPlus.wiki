@@ -4,7 +4,7 @@ This page will show you how to easily set up the permissions of your staff team 
 ***
 
 # Ban/Mute Function  
-Let `(x)` be either ban or mute.
+Let `(x)` be either `ban` or `mute`.
   
 ## General
 `custombansplus.(x)` gives the user access to `/ban` or `/mute`.  
